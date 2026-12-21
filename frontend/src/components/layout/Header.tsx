@@ -13,7 +13,7 @@ export default function Header({ status }: HeaderProps) {
         <header className="app-header">
             <div className="header-brand">
                 <h2>Performance Intelligence</h2>
-                <span>Digital Finance Plataform</span>
+                <span>Digital Finance Platform</span>
             </div>
 
             <div className="header-actions">

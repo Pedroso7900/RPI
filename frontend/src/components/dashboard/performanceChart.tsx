@@ -8,7 +8,7 @@ import type {
   MetricFormat,
 } from "../../Types/perfromance"
 
-import "./PerformanceChart.css";
+import "./performanceChart.css";
 
 interface PerformanceChartProps {
   title: string;
@@ -74,7 +74,7 @@ export default function PerformanceChart({
       record.budget !== undefined
   );
 
-  const formatter = new Intl.NumberFormat("pt-BR", {
+  const formatter = new Intl.NumberFormat("en-US", {
     style:
       format === "percent"
         ? "percent"
@@ -83,7 +83,7 @@ export default function PerformanceChart({
           : "decimal",
 
     currency: "EUR",
-    maximumFractionDigits: format === "percent" ? 1 : 0,
+    maximumFractionDigits: format === "integer" ? 0 : 2,
     minimumFractionDigits: 0,
   });
 
@@ -146,7 +146,7 @@ export default function PerformanceChart({
     },
 
     yAxis: {
-      type: "value",
+      type: "value", scale: chartType === "line",
 
       axisLabel: {
         color: "#9ca3af",
@@ -231,4 +231,3 @@ export default function PerformanceChart({
     </article>
   );
 }
-                   
