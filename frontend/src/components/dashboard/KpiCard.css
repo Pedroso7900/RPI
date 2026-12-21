@@ -1,0 +1,67 @@
+.kpi-card {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+
+    padding: 24px;
+
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+
+    transition: border-color 0.2s;
+}
+
+.kpi-card:hover {
+    border-color: var(--color-primary);
+}
+
+.kpi-label {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--color-text-secondary);
+}
+
+.kpi-value {
+    font-size: 32px;
+    font-weight: 600;
+    letter-spacing: -1px;
+
+    color: var(--color-text);
+
+    font-variant-numeric: tabular-nums;
+}
+
+.kpi-comparison {
+    font-size: 12px;
+    color: var(--color-text-secondary);
+}
+
+/* Agora fazer uma regra para se for negativo para algumas opções, colocamos como vemrelho e se for positivo como verde, porém para as comparações de Budget e afins. */
+
+.kpi-comparison.metric-positive {
+    color: var(--color-success);
+}
+
+.kpi-comparison.metric-critical {
+    color: var(--color-danger);
+}
+
+/* Financial status rules - basicamente colocar cores dinamicas para os valores do PMA, se for 15+ é verde, mediano abaixo de 7, vermelho abaixo de 4 e preto é crítico negativo */
+/* Regra exclusiva para o PMA Actualized % */
+
+.kpi-card.metric-critical {
+    border-color: var(--color-danger);
+}
+
+.kpi-card.metric-warning {
+    border-color: var(--color-warning);
+}
+
+.kpi-card.metric-positive {
+    border-color: var(--color-success);
+}
+
+.kpi-card.metric-insane {
+    border-color: black;
+}

@@ -1,0 +1,157 @@
+
+.analytics-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.financial-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  padding: 24px;
+  min-width: 0;
+
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+}
+
+.financial-caption {
+  color: var(--color-text-secondary);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.financial-tabs,
+.financial-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.financial-filter {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  flex: 1;
+  min-width: 140px;
+
+  font-size: 12px;
+  color: var(--color-text-secondary);
+}
+
+.financial-filter select,
+.financial-tabs button {
+  padding: 10px 14px;
+
+  background: var(--color-background);
+  color: var(--color-text);
+
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+
+  font: inherit;
+  color-scheme: dark;
+  cursor: pointer;
+}
+
+.financial-tabs button.active,
+.movement-item.active {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.financial-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.financial-table {
+  width: 100%;
+  border-collapse: collapse;
+
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.financial-table th,
+.financial-table td {
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--color-border);
+
+  white-space: nowrap;
+  text-align: right;
+}
+
+.financial-table thead th {
+  color: var(--color-primary);
+  font-weight: 500;
+}
+
+.financial-table th:first-child {
+  text-align: left;
+  position: sticky;
+  left: 0;
+
+  background: var(--color-surface);
+  z-index: 1;
+}
+
+.financial-table th small {
+  display: block;
+  margin-top: 5px;
+
+  color: var(--color-text-secondary);
+  font-size: 10px;
+}
+
+.financial-table tbody tr:hover {
+  background: #ffffff05;
+}
+
+.financial-table .selected-market,
+.financial-table .selected-market td {
+  color: var(--color-primary);
+  background: #ffcc3309;
+}
+
+.market-link {
+  color: inherit;
+  background: transparent;
+  border: none;
+  text-align: left;
+}
+
+.market-link:hover {
+  color: var(--color-primary);
+  text-decoration: underline;
+}
+
+.movement-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.movement-item {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  align-items: center;
+  gap: 12px;
+
+  padding: 14px;
+
+  text-align: left;
+  color: var(--color-text);
+
+  background: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+}
+
+.movement-item:hover {
+  border-color: var(--color-primary);
+}

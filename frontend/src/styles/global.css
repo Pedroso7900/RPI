@@ -1,0 +1,57 @@
+:root {
+
+    /*   
+    Estamos setando aqui as cores principais do site para usarmos de forma global. Essa é a identidade visual do nosso sistema, todas cores chamam elas setadas aqui.
+    */
+
+    --color-primary: #ffcc33;
+
+    --color-background: #111316;
+    --color-surface: #1b1e23;
+    --color-border: #30343a;
+
+    --color-text: #f4f4f5;
+    --color-text-secondary: #9ca3af;
+
+    --color-success: #22c55e;
+    --color-danger: #ef4444;
+    --color-warning: #f59e0b;
+
+    --sidebar-width: 250px;
+    --sidebar-height: 72px;
+    
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*
+Aqui vamos montando o site todo pra rodar no padrão, ent colocamos o body e classificamos todos os itens do body sempre sendo as cores da variavel
+var( aqui ta a cor que setamos la em cima em root, só inserir )
+desse jeito ta ficando tudo padrão, inserimos novos elementos, n precisamos vir aqui e criar uma nova aba pra esse elemento, copiar o codigo HEX, aqui ja mata isso
+
+* --comentarios estudos--*
+Em qualquer outro arquivo CSS que abrirmos podemos chamar essas variaveis criadas aqui com color: var(--color-escolhida);
+
+Isso é um principio pratico do principio DRY - Don't Repeat Yourself. Ou seja, n ficar caçando e repetindo código, temos um código base e se quisermos mudar todas as cores
+só a gente mudar direto na variavel geral global, ai altera tudo de uma vez e n precisa ficar procurando as cores pra mudar tudo.
+*/
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--color-background);
+    color: var(--color-text);
+
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+#root {
+    min-height: 100vh;
+}
