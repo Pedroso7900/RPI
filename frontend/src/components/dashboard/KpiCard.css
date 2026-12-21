@@ -46,22 +46,3 @@
 .kpi-comparison.metric-critical {
     color: var(--color-danger);
 }
-
-/* Financial status rules - basicamente colocar cores dinamicas para os valores do PMA, se for 15+ é verde, mediano abaixo de 7, vermelho abaixo de 4 e preto é crítico negativo */
-/* Regra exclusiva para o PMA Actualized % */
-
-.kpi-card.metric-critical {
-    border-color: var(--color-danger);
-}
-
-.kpi-card.metric-warning {
-    border-color: var(--color-warning);
-}
-
-.kpi-card.metric-positive {
-    border-color: var(--color-success);
-}
-
-.kpi-card.metric-insane {
-    border-color: black;
-}
