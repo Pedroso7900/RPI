@@ -4,7 +4,7 @@ import { useState } from "react";
 import PerformanceChart from
   "../components/dashboard/performanceChart";
 
-import { mockSnapshots } from "../data/mockSnapshot";
+import { mockSnapshots, periods } from "../data/mockSnapshot";
 
 import { ALL_VEHICLES } from "../Types/perfromance";
 
@@ -53,8 +53,8 @@ export default function Analytics() {
 
     const [vehicle, setVehicle] = useState(ALL_VEHICLES);
     const [market, setMarket] = useState("All Markets");
-    const [period, setPeriod] = useState("2026-10");
-    const [metricId, setMetricId] = useState("vme-unit");
+    const [period, setPeriod] = useState(periods[0]);
+    const [metricId, setMetricId] = useState("incentives");
     const [lag, setLag] = useState("1");
 
     const vehicles = Array.from(
@@ -65,9 +65,7 @@ export default function Analytics() {
     new Set(mockSnapshots.map((item) => item.market))
     );
 
-    const periods = Array.from(
-    new Set(mockSnapshots.map((item) => item.period))
-    ).sort().reverse();
+
 
     const definitions = getMetricDefinitions(mockSnapshots);
 

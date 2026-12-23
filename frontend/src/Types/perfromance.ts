@@ -1,7 +1,7 @@
 export type MetricFormat = 
     | "integer"
     | "currency"
-    | "percent";
+    | "decimal" | "percent";
 
 export interface FinancialMetric {
     id: string;

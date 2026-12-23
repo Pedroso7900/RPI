@@ -5,6 +5,7 @@ import { Routes, Route } from "react-router-dom";
 import MainLayout from "./components/layout/MainLayout";
 
 import Overview from "./pages/Overview";
+import EconomicRadar from "./pages/EconomicRadar";
 import Vehicles from "./pages/Vehicles";
 import ForecastingLab from "./pages/forecastingLab";
 import PlaceholderPage from "./pages/PlaceholderPage";
@@ -35,10 +36,10 @@ export default function App() {
       }
 
       VerifyConnection();
-      
+
       const interval = setInterval(VerifyConnection, 10000);
       return () => clearInterval(interval)
-    });
+    }, []);
 
   return (
     <MainLayout status={status}>
@@ -55,7 +56,7 @@ export default function App() {
 
       <Route path="/competitive-radar" element={<PlaceholderPage title="Competitive Radar"/>} />
 
-      <Route path="/economic-radar" element={<PlaceholderPage title="Economic Radar"/>} />
+      <Route path="/economic-radar" element={<EconomicRadar/>} />
 
       <Route path="/ai-intelligence" element={<PlaceholderPage title="AI Intelligence"/>} />
 
